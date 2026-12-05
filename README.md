@@ -9,7 +9,7 @@ I develop software, developer tools, web applications and educational technologi
 | Project | Website Link | GitHub Repo
 |---|---|---|
 | PLUGcode | https://itsprompt.github.io/PLUGCode/ | https://github.com/itsprompt/PLUGCode/
-| Emoji diary | https://itsprompt.github.io/create-diary/ | https://github.com/itsprompt/create-diary/
+| Daynote | https://itsprompt.github.io/Daynote/ | https://github.com/itsprompt/Daynote/
 
 ## Technical Expertise
 
