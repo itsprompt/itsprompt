@@ -25,8 +25,8 @@ Visual Studio Code, Visual Studio, Git, GitHub, Yarn
 
 ## Organizations
 
-- [Study Buds LLC](https://github.com/Study-Buds-LLC)
-- [BitCode Inc.](https://github.com/BitCode-Inc)
+- [Study Buds](https://github.com/Study-Buds-LLC)
+- [Blueblock Games Studio](https://github.com/Blueblock-Games)
 - [Carbonslate](https://github.com/Carbonslate)
 
 ## Connect
